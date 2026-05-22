@@ -1,0 +1,1803 @@
+﻿
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brownies Cookies Renyah by Fa Kitchen - Kecanduan Cokelat Sejati!</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons (Via CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* CSS Variables untuk Tema Premium Brownies */
+        :root {
+            --primary-color: #4A2c2a; /* Deep Chocolate Brown */
+            --secondary-color: #D4AF37; /* Warm Gold */
+            --dark-color: #261413; /* Darker Chocolate */
+            --light-color: #FFFDF9; /* Soft Off-White */
+            --accent-color: #E25C3D; /* Soft Coral Red untuk Urgensi/CTA */
+            --text-color: #3C2F2F; /* Warm Dark Grey */
+            --text-light: #706261;
+            --border-radius: 12px;
+            --shadow: 0 10px 30px rgba(74, 44, 42, 0.08);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--light-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            color: var(--dark-color);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Utility Classes */
+        .text-center { text-align: center; }
+        .text-accent { color: var(--accent-color); }
+        .text-gold { color: var(--secondary-color); }
+        .badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.15);
+            color: var(--dark-color);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 16px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        /* Floating Promo Bar */
+        .promo-bar {
+            background: var(--primary-color);
+            color: #fff;
+            text-align: center;
+            padding: 10px 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            border-bottom: 2px solid var(--secondary-color);
+        }
+
+        /* Header Navigation */
+        header {
+            background: rgba(255, 253, 249, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.03);
+            border-bottom: 1px solid rgba(74, 44, 42, 0.05);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--primary-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-img {
+            height: 55px;
+            width: 55px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid var(--secondary-color);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo span {
+            color: var(--secondary-color);
+        }
+
+        .cta-header-btn {
+            background: var(--primary-color);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            border: 2px solid var(--primary-color);
+        }
+
+        .cta-header-btn:hover {
+            background: transparent;
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0 100px 0;
+            background: radial-gradient(circle at 100% 100%, rgba(214, 175, 55, 0.08) 0%, rgba(255, 253, 249, 1) 70%);
+            position: relative;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.10fr 0.90fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero-title span {
+            background: linear-gradient(120deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-tagline {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 35px;
+            font-weight: 500;
+        }
+
+        .hero-cta-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn-primary {
+            background: var(--accent-color);
+            color: #fff;
+            padding: 18px 36px;
+            border-radius: var(--border-radius);
+            font-size: 1.2rem;
+            font-weight: 800;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            box-shadow: 0 10px 20px rgba(226, 92, 61, 0.3);
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(226, 92, 61, 0.5);
+            background: #d14d30;
+        }
+
+        .btn-subtext {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero-image-container {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 400px;
+            width: 100%;
+        }
+
+        .hero-img-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: var(--secondary-color);
+            opacity: 0.15;
+            filter: blur(80px);
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        /* Imej Produk Sebenar */
+        .hero-product-img {
+            width: 100%;
+            max-width: 420px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(74, 44, 42, 0.25);
+            border: 4px solid var(--secondary-color);
+            z-index: 2;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-12px) rotate(1deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        /* Trust Stats Bar */
+        .trust-stats {
+            background: #fff;
+            padding: 30px 0;
+            border-top: 1px solid rgba(74, 44, 42, 0.05);
+            border-bottom: 1px solid rgba(74, 44, 42, 0.05);
+            box-shadow: var(--shadow);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .stat-item p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        /* Masalah & Solusi */
+        .problem-solution {
+            padding: 100px 0;
+            background: #fff;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .problem-card {
+            background: #FFFDF9;
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--accent-color);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .problem-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .problem-card i {
+            font-size: 2rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        .problem-card h4 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: var(--dark-color);
+        }
+
+        .solution-banner {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--dark-color) 100%);
+            border-radius: 20px;
+            padding: 50px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .solution-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 300px;
+            height: 300px;
+            background: var(--secondary-color);
+            opacity: 0.1;
+            border-radius: 50%;
+            filter: blur(50px);
+        }
+
+        .solution-content {
+            flex: 1.2;
+        }
+
+        .solution-content h3 {
+            color: var(--secondary-color);
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .solution-content p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .solution-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .sol-feat {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+        }
+
+        .sol-feat i {
+            color: var(--secondary-color);
+        }
+
+        .solution-image {
+            flex: 0.8;
+            display: flex;
+            justify-content: center;
+            z-index: 2;
+            min-height: 200px;
+        }
+
+        .solution-product-img {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            border-radius: 15px;
+            border: 3px solid var(--secondary-color);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        /* Fitur Unggulan */
+        .features-section {
+            padding: 100px 0;
+            background: linear-gradient(180deg, #FFFDF9 0%, #F5EFE6 100%);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature-item {
+            background: #fff;
+            border-radius: var(--border-radius);
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid rgba(74, 44, 42, 0.02);
+        }
+
+        .feature-item:hover {
+            transform: translateY(-8px);
+            border-color: var(--secondary-color);
+        }
+
+        .feature-icon-wrapper {
+            width: 80px;
+            height: 80px;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px auto;
+        }
+
+        .feature-icon-wrapper i {
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        .feature-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+
+        .feature-item p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* Testimoni */
+        .testimonials {
+            padding: 100px 0;
+            background: #fff;
+        }
+
+        .testi-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .testi-card {
+            background: var(--light-color);
+            padding: 35px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .testi-card::before {
+            content: "\f10d";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 3rem;
+            color: rgba(74, 44, 42, 0.04);
+            pointer-events: none;
+        }
+
+        .stars {
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+
+        .testi-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            color: var(--text-color);
+            font-size: 0.95rem;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .user-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+
+        .user-details h5 {
+            font-size: 1rem;
+            color: var(--dark-color);
+        }
+
+        .user-details p {
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+
+        /* Penawaran Pakej */
+        .pricing-section {
+            padding: 100px 0;
+            background: #FDF9F3;
+            border-top: 1px solid rgba(74, 44, 42, 0.05);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            align-items: stretch;
+            margin-top: 40px;
+        }
+
+        .price-card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 50px 35px 40px 35px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            border: 2px solid transparent;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+
+        .price-card.popular {
+            border-color: var(--secondary-color);
+            transform: scale(1.05);
+            z-index: 5;
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--secondary-color);
+            color: var(--dark-color);
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 10px rgba(212,175,55,0.3);
+        }
+
+        .price-card h4 {
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+        }
+
+        .price-card .price-tag {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--dark-color);
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .price-card .price-tag span {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .price-features {
+            list-style: none;
+            margin-bottom: 35px;
+            text-align: left;
+        }
+
+        .price-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.03);
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .price-features li i {
+            color: #2ECC71;
+        }
+
+        .price-card .btn-order {
+            width: 100%;
+            background: var(--primary-color);
+            color: #fff;
+            padding: 15px;
+            border-radius: var(--border-radius);
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-block;
+            transition: var(--transition);
+            border: 2px solid var(--primary-color);
+        }
+
+        .price-card.popular .btn-order {
+            background: var(--accent-color);
+            border-color: var(--accent-color);
+            box-shadow: 0 10px 20px rgba(226, 92, 61, 0.2);
+        }
+
+        .price-card.popular .btn-order:hover {
+            background: transparent;
+            color: var(--accent-color);
+        }
+
+        .price-card .btn-order:hover {
+            background: transparent;
+            color: var(--primary-color);
+        }
+
+        /* Formulir Pemesanan */
+        .order-section {
+            padding: 100px 0;
+            background: #fff;
+        }
+
+        .order-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        .order-form-container {
+            background: #FFFDF9;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(74, 44, 42, 0.05);
+        }
+
+        .order-form-container h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+            color: var(--dark-color);
+            font-size: 0.9rem;
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border-radius: var(--border-radius);
+            border: 2px solid rgba(74, 44, 42, 0.1);
+            background: #fff;
+            color: var(--text-color);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.1);
+        }
+
+        .radio-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .radio-box {
+            border: 2px solid rgba(74, 44, 42, 0.1);
+            padding: 15px;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: var(--transition);
+            font-weight: 600;
+        }
+
+        .radio-box input {
+            width: auto;
+        }
+
+        .radio-box.selected {
+            border-color: var(--secondary-color);
+            background: rgba(212, 175, 55, 0.05);
+        }
+
+        /* Invoice Ringkasan */
+        .invoice-box {
+            background: #F5EFE6;
+            border-radius: var(--border-radius);
+            padding: 25px;
+            margin-top: 30px;
+            border: 1px dashed var(--primary-color);
+        }
+
+        .invoice-title {
+            font-weight: 800;
+            font-size: 1.1rem;
+            border-bottom: 1px solid rgba(74, 44, 42, 0.1);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .invoice-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .invoice-total {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(74, 44, 42, 0.1);
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: var(--dark-color);
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: #25D366; /* WhatsApp Green */
+            color: #fff;
+            padding: 18px;
+            border-radius: var(--border-radius);
+            font-size: 1.2rem;
+            font-weight: 800;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .btn-submit:hover {
+            background: #20ba59;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px rgba(37, 211, 102, 0.35);
+        }
+
+        /* Box Garansi */
+        .guarantee-box {
+            background: rgba(212, 175, 55, 0.08);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            margin-bottom: 40px;
+        }
+
+        .guarantee-box i {
+            font-size: 3rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        .guarantee-box h4 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+
+        .guarantee-box p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Timer Mundur */
+        .countdown-container {
+            background: linear-gradient(135deg, var(--accent-color) 0%, #C0392B 100%);
+            color: #fff;
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(226, 92, 61, 0.2);
+        }
+
+        .countdown-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .timer-segment {
+            background: rgba(0,0,0,0.15);
+            padding: 15px 20px;
+            border-radius: var(--border-radius);
+            min-width: 80px;
+        }
+
+        .timer-num {
+            font-size: 2rem;
+            font-weight: 800;
+            display: block;
+        }
+
+        .timer-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            opacity: 0.8;
+        }
+
+        /* FAQ */
+        .faq-section {
+            padding: 100px 0;
+            background: #FFFDF9;
+        }
+
+        .faq-accordion {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #fff;
+            border-radius: var(--border-radius);
+            margin-bottom: 15px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            border: 1px solid rgba(74, 44, 42, 0.02);
+        }
+
+        .faq-question {
+            padding: 24px 30px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--dark-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            background: rgba(212, 175, 55, 0.02);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s cubic-bezier(0, 1, 0, 1);
+            padding: 0 30px;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 1000px;
+            transition: max-height 0.3s cubic-bezier(1, 0, 1, 0);
+            padding-bottom: 24px;
+        }
+
+        .faq-item.active .faq-question {
+            border-bottom: 1px solid rgba(74, 44, 42, 0.05);
+        }
+
+        .faq-icon {
+            transition: var(--transition);
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+            color: var(--secondary-color);
+        }
+
+        /* Sticky Bottom CTA Mobile */
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #fff;
+            box-shadow: 0 -5px 25px rgba(0,0,0,0.1);
+            padding: 15px 24px;
+            display: none;
+            z-index: 999;
+            align-items: center;
+            justify-content: space-between;
+            border-top: 2px solid var(--secondary-color);
+        }
+
+        .sticky-cta .sticky-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sticky-cta .sticky-title {
+            font-weight: 800;
+            font-size: 0.95rem;
+            color: var(--dark-color);
+        }
+
+        .sticky-cta .sticky-price {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--accent-color);
+        }
+
+        .sticky-cta .btn-sticky {
+            background: var(--accent-color);
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-color);
+            color: rgba(255,255,255,0.7);
+            padding: 80px 0 30px 0;
+            border-top: 5px solid var(--secondary-color);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo-img {
+            height: 60px;
+            width: 60px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid var(--secondary-color);
+        }
+
+        .footer-logo span {
+            color: var(--secondary-color);
+        }
+
+        .footer-title {
+            color: #fff;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary-color);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 30px;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 1024px) {
+            .hero-title { font-size: 2.8rem; }
+            .problems-grid, .features-grid, .testi-grid, .pricing-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .pricing-grid .price-card.popular {
+                transform: scale(1);
+            }
+            .pricing-grid { gap: 20px; }
+            .solution-banner {
+                flex-direction: column;
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 40px;
+            }
+            .hero-cta-wrapper {
+                align-items: center;
+            }
+            .hero-title { font-size: 2.5rem; }
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            .problems-grid, .features-grid, .testi-grid, .pricing-grid, .footer-grid, .order-grid {
+                grid-template-columns: 1fr;
+            }
+            .solution-features {
+                grid-template-columns: 1fr;
+            }
+            .sticky-cta {
+                display: flex;
+            }
+            body {
+                padding-bottom: 75px; /* Ruang untuk sticky bar */
+            }
+            header .cta-header-btn {
+                display: none;
+            }
+            .order-form-container {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Promo Bar (Membangun Urgensi) -->
+    <div class="promo-bar">
+        🔥 TAWARAN ISTIMEWA: DISKAUN SEHINGGA 40% + FREE POSTAGE UNTUK 50 PELANGGAN TERAWAL HARI INI!
+    </div>
+
+    <!-- Header / Navigasi -->
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <div class="logo-container" id="main-logo-container">
+                    <img src="598883.jpg" id="header-logo" onerror="handleLogoError(this, 'header-logo')" alt="Fa Kitchen Logo" class="logo-img">
+                    <span>Fa Kitchen</span>
+                </div>
+            </a>
+            <a href="#order" class="cta-header-btn">Beli Sekarang</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge">🔥 Kudapan Viral Terlaris</span>
+                <h1 class="hero-title">
+                    Garing Di Luar, <span>Cair & Mewah</span> Dengan Coklat Di Dalam!
+                </h1>
+                <p class="hero-tagline">
+                    Nikmati sensasi kerangupan luar biasa <strong>Brownies Cookies Rangup by Fa Kitchen</strong>. Dibuat premium menggunakan 100% Coklat Beryls tulen tanpa bahan pengawet.
+                </p>
+                <div class="hero-cta-wrapper">
+                    <a href="#order" class="btn-primary">
+                        <i class="fa-solid fa-cart-shopping"></i> Dapatkan Diskaun 40% Sekarang
+                    </a>
+                    <div class="btn-subtext">
+                        <span><i class="fa-solid fa-truck text-gold"></i> Penghantaran Pantas</span>
+                        <span>•</span>
+                        <span><i class="fa-solid fa-shield-halved text-gold"></i> Jaminan Rangup & Sedap</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image-container" id="hero-img-container">
+                <div class="hero-img-bg"></div>
+                <!-- Imej Produk Utama dengan Pengendali Ralat Dinamik -->
+                <img src="599106.jpg" id="hero-product-image" onerror="handleProductError(this)" alt="Brownies Cookies by Fa Kitchen" class="hero-product-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stat Kredibiliti -->
+    <section class="trust-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>150,000+</h3>
+                    <p>Balang Terjual</p>
+                </div>
+                <div class="stat-item">
+                    <h3>99.4%</h3>
+                    <p>Pelanggan Berpuas Hati</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Bahan Premium Halal</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24 Jam</h3>
+                    <p>Jaminan Ganti Baru Jika Lemau</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Masalah & Solusi -->
+    <section class="problem-solution">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Pernah Hadapi Masalah Ini?</span>
+                <h2>Sering Kecewa Dengan Biskut Coklat Di Pasaran?</h2>
+                <p style="color: var(--text-light)">Kami faham, bukan mudah nak cari biskut coklat yang betul-betul menepati selera premium anda.</p>
+            </div>
+
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <i class="fa-solid fa-face-frown"></i>
+                    <h4>Biskut Terlalu Manis</h4>
+                    <p>Baru makan 2-3 keping dah rasa muak gila sebab kandungan gula potong kaki yang melampau.</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fa-solid fa-cookie"></i>
+                    <h4>Keras Macam Batu</h4>
+                    <p>Bukannya rangup "crispy", tapi keras sampai sakit gigi nak mengunyah. Kurang nikmat!</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fa-solid fa-droplet-slash"></i>
+                    <h4>Rasa Coklat Murahan</h4>
+                    <p>Hanya menggunakan serbuk koko biasa, tiada rasa kemewahan coklat asli yang "rich".</p>
+                </div>
+            </div>
+
+            <div class="solution-banner">
+                <div class="solution-content">
+                    <span style="color: var(--secondary-color); font-weight: 800; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 1px;">Kini Segalanya Berubah!</span>
+                    <h3>Kenalkan: Brownies Cookies Rangup by Fa Kitchen</h3>
+                    <p>Inovasi cookies garing nipis sekata dengan rasa brownies premium sebenar. Rangup krup-krap, kurang manis, dan kaya dengan rasa coklat asli yang melimpah-limpah dalam setiap gigitan!</p>
+                    <div class="solution-features">
+                        <div class="sol-feat"><i class="fa-solid fa-circle-check"></i> 100% Mentega Tulen & Coklat Beryls</div>
+                        <div class="sol-feat"><i class="fa-solid fa-circle-check"></i> Ketebalan Sempurna Untuk Kerangupan</div>
+                        <div class="sol-feat"><i class="fa-solid fa-circle-check"></i> Sesuai Untuk Seisi Keluarga</div>
+                        <div class="sol-feat"><i class="fa-solid fa-circle-check"></i> Standard Kebersihan Yang Ketat</div>
+                    </div>
+                </div>
+                <div class="solution-image" id="solution-img-container">
+                    <!-- Imej Banner Kedua dengan Pengendali Ralat Dinamik -->
+                    <img src="599106.jpg" id="solution-product-image" onerror="handleSolutionProductError(this)" alt="Fa Kitchen Brownies Cookies" class="solution-product-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mengapa Memilih Kami -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Rahsia Kelezatan</span>
+                <h2>Mengapa "Fa Kitchen" Menjadi Pilihan No. 1 Malaysia?</h2>
+                <p style="color: var(--text-light)">Kami tidak berkompromi dengan kualiti. Setiap bahan dipilih dengan teliti demi kepuasan maksimum anda.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-crown"></i>
+                    </div>
+                    <h3>Coklat Premium Beryls</h3>
+                    <p>Kami hanya menggunakan coklat masakan premium jenama Beryls untuk menghasilkan rasa coklat yang "bold", mewah dan tidak terlalu manis.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3>Kerangupan Berganda</h3>
+                    <p>Melalui teknik pembakar khas, cookies kami berjaya mencapai tahap nipis yang ideal supaya ia kekal rangup kriuk-kriuk dalam tempoh masa yang lama.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h3>Freshly Baked Setiap Hari</h3>
+                    <p>Bukan stok lama yang berhabuk! Cookies kami dibakar segar setiap hari dari dapur Fa Kitchen mengikut tempahan masuk bagi menjamin kesegarannya.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni Pelanggan -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Ulasan Jujur</span>
+                <h2>Apa Kata Mereka Yang Dah Cuba?</h2>
+                <p style="color: var(--text-light)">Lebih beribu testimoni positif diterima. Ini sebahagian ulasan daripada pelanggan setia kami.</p>
+            </div>
+
+            <div class="testi-grid">
+                <div class="testi-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testi-text">"Sedap sangat! Rangup dia tak keras langsung. Sekali makan tak sedar dah habis setengah balang. Rasa coklat dia memang premium gila, tak manis sangat."</p>
+                    <div class="user-info">
+                        <div class="user-avatar">SA</div>
+                        <div class="user-details">
+                            <h5>Siti Aminah</h5>
+                            <p>Suri Rumah, Selangor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testi-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testi-text">"Anak-anak berebut makan cookies ni! Senang sebab packaging dia sangat kemas dan tak hancur bila sampai. Dah repeat order kali ke-3!"</p>
+                    <div class="user-info">
+                        <div class="user-avatar">KH</div>
+                        <div class="user-details">
+                            <h5>Khairul Hilmi</h5>
+                            <p>Eksekutif Jualan, KL</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testi-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testi-text">"Memang berbaloi beli! Cookies ni nipis gila pastu chips dia melimpah. Memang sesuai buat kunyah waktu buat kerja kat ofis. 10/10 bintang saya bagi."</p>
+                    <div class="user-info">
+                        <div class="user-avatar">NF</div>
+                        <div class="user-details">
+                            <h5>Nurul Farhana</h5>
+                            <p>Pensyarah, Johor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Harga & Tawaran -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Pakej Istimewa</span>
+                <h2>Pilih Pakej Penyelamat Selera Anda</h2>
+                <p style="color: var(--text-light)">Dapatkan diskaun lebih tinggi dengan pembelian pakej kombo. Lebih jimat, lebih puas mengunyah!</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Pakej 1 -->
+                <div class="price-card">
+                    <div>
+                        <h4>Pakej Single Trial</h4>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">Sesuai untuk yang baru nak cuba rasa</p>
+                        <div class="price-tag"><span>RM</span>18</div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> 1 Balang Brownies Cookies</li>
+                            <li><i class="fa-solid fa-check"></i> Berat Bersih 220g±</li>
+                            <li><i class="fa-solid fa-check"></i> Balang Seal Kedap Udara</li>
+                            <li style="color: var(--text-light);"><i class="fa-solid fa-xmark" style="color: var(--accent-color);"></i> Tiada Free Postage</li>
+                        </ul>
+                    </div>
+                    <a href="#order" class="btn-order" onclick="selectPackage('Single', 18)">Pilih Pakej Ini</a>
+                </div>
+
+                <!-- Pakej 2 (Popular) -->
+                <div class="price-card popular">
+                    <div class="popular-badge">Paling Laris</div>
+                    <div>
+                        <h4>Pakej Kombo Puas (3 Balang)</h4>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">Sesuai untuk seisi keluarga & stok seminggu</p>
+                        <div class="price-tag" style="color: var(--accent-color);"><span>RM</span>45</div>
+                        <p style="text-decoration: line-through; color: var(--text-light); margin-top: -15px; margin-bottom: 15px; font-weight: 600;">Asal: RM54</p>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> 3 Balang Brownies Cookies</li>
+                            <li><i class="fa-solid fa-check"></i> Berat Bersih 660g± (Total)</li>
+                            <li><i class="fa-solid fa-check"></i> Percuma Premium Gift Box</li>
+                            <li><i class="fa-solid fa-check"></i> <strong>FREE POSTAGE (Semenanjung)</strong></li>
+                            <li><i class="fa-solid fa-check"></i> Jimat RM9 serta-merta!</li>
+                        </ul>
+                    </div>
+                    <a href="#order" class="btn-order" onclick="selectPackage('Kombo', 45)">Pilih Pakej Laris</a>
+                </div>
+
+                <!-- Pakej 3 -->
+                <div class="price-card">
+                    <div>
+                        <h4>Pakej Borong Bahagia (5 Balang)</h4>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">Sesuai untuk peminat setia & kongsikan kegembiraan</p>
+                        <div class="price-tag"><span>RM</span>70</div>
+                        <p style="text-decoration: line-through; color: var(--text-light); margin-top: -15px; margin-bottom: 15px; font-weight: 600;">Asal: RM90</p>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> 5 Balang Brownies Cookies</li>
+                            <li><i class="fa-solid fa-check"></i> Berat Bersih 1.1kg± (Total)</li>
+                            <li><i class="fa-solid fa-check"></i> Percuma Premium Gift Box</li>
+                            <li><i class="fa-solid fa-check"></i> <strong>FREE POSTAGE (Seluruh Malaysia)</strong></li>
+                            <li><i class="fa-solid fa-check"></i> Penjimatan Hebat RM20!</li>
+                        </ul>
+                    </div>
+                    <a href="#order" class="btn-order" onclick="selectPackage('Borong', 70)">Pilih Pakej Borong</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Borang Tempahan & Kalkulator Dinamik -->
+    <section class="order-section" id="order">
+        <div class="container">
+            <div class="order-grid">
+                
+                <!-- Borang Tempahan -->
+                <div class="order-form-container">
+                    <h3><i class="fa-solid fa-file-invoice-dollar text-gold"></i> Isi Borang Tempahan Pantas</h3>
+                    <p style="color: var(--text-light); margin-bottom: 30px;">Lengkapkan butiran anda di bawah. Tempahan akan dihantar terus ke WhatsApp kami untuk proses pantas.</p>
+                    
+                    <form id="purchaseForm" onsubmit="submitToWhatsapp(event)">
+                        <div class="form-group">
+                            <label for="fullName">Nama Penuh <span class="text-accent">*</span></label>
+                            <input type="text" id="fullName" required placeholder="Sila masukkan nama penuh anda">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">No. Telefon WhatsApp <span class="text-accent">*</span></label>
+                            <input type="tel" id="phone" required placeholder="Contoh: 0162365181">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Alamat Penghantaran Lengkap <span class="text-accent">*</span></label>
+                            <textarea id="address" rows="3" required placeholder="Sila masukkan alamat penuh termasuk Poskod dan Negeri"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Pilih Pakej Cookies <span class="text-accent">*</span></label>
+                            <div class="radio-options">
+                                <div class="radio-box selected" onclick="updateFormPackage('Single', 18, this)">
+                                    <input type="radio" name="packageGroup" checked id="pkgSingle">
+                                    <span>Single (RM18)</span>
+                                </div>
+                                <div class="radio-box" onclick="updateFormPackage('Kombo', 45, this)">
+                                    <input type="radio" name="packageGroup" id="pkgKombo">
+                                    <span>Kombo 3 Balang (RM45)</span>
+                                </div>
+                            </div>
+                            <div class="radio-options" style="margin-top: 15px;">
+                                <div class="radio-box" style="grid-column: span 2;" onclick="updateFormPackage('Borong', 70, this)">
+                                    <input type="radio" name="packageGroup" id="pkgBorong">
+                                    <span>Borong 5 Balang (RM70)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="deliveryArea">Kawasan Penghantaran <span class="text-accent">*</span></label>
+                            <select id="deliveryArea" onchange="calculateTotal()" required>
+                                <option value="Semenanjung">Semenanjung Malaysia</option>
+                                <option value="SabahSarawak">Sabah / Sarawak</option>
+                            </select>
+                        </div>
+
+                        <!-- Ringkasan Tempahan Dinamik -->
+                        <div class="invoice-box">
+                            <div class="invoice-title">
+                                <span>Ringkasan Pesanan</span>
+                                <span class="text-gold" id="invoicePackage">Single Trial</span>
+                            </div>
+                            <div class="invoice-row">
+                                <span>Harga Produk</span>
+                                <span id="invoiceProductPrice">RM 18.00</span>
+                            </div>
+                            <div class="invoice-row">
+                                <span>Kos Penghantaran (Postage)</span>
+                                <span id="invoicePostage">RM 8.00</span>
+                            </div>
+                            <div class="invoice-total">
+                                <span>Jumlah Keseluruhan</span>
+                                <span id="invoiceTotal" class="text-accent">RM 26.00</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <i class="fa-brands fa-whatsapp"></i> Hantar Tempahan Via WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Kredibiliti & Kaunter Masa -->
+                <div>
+                    <div class="guarantee-box">
+                        <i class="fa-solid fa-ribbon"></i>
+                        <h4>Jaminan "Krup Krap" 100% Ganti Baru!</h4>
+                        <p>Kami sangat mementingkan kualiti. Jika cookies yang anda terima didapati lemau, rosak teruk atau tidak rangup dalam masa 24 jam selepas terima, hubungi kami untuk mendapatkan ganti baru secara PERCUMA tanpa banyak soal!</p>
+                    </div>
+
+                    <div class="countdown-container">
+                        <p class="countdown-title">🚨 AMARAN: Tawaran Diskaun Akan Tamat Pada Bila-Bila Masa!</p>
+                        <p style="margin-bottom: 20px; font-size: 0.95rem; opacity: 0.9;">Stok harian dari dapur kami sangat terhad bagi memastikan kesegaran berkualiti tinggi. Pesan sekarang sebelum harga kembali asal!</p>
+                        <div class="timer">
+                            <div class="timer-segment">
+                                <span class="timer-num" id="hours">02</span>
+                                <span class="timer-label">Jam</span>
+                            </div>
+                            <div class="timer-segment">
+                                <span class="timer-num" id="minutes">45</span>
+                                <span class="timer-label">Minit</span>
+                            </div>
+                            <div class="timer-segment">
+                                <span class="timer-num" id="seconds">18</span>
+                                <span class="timer-label">Saat</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Soalan Lazim</span>
+                <h2>Sering Ditanya Oleh Pelanggan</h2>
+                <p style="color: var(--text-light)">Ada sebarang kemusykilan? Kami sediakan jawapan pantas di bawah.</p>
+            </div>
+
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Adakah Brownies Cookies ini halal?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ya, semestinya! Semua bahan mentah yang kami gunakan seperti mentega tulen, tepung gandum dan coklat premium jenama Beryls dijamin mempunyai sijil Halal JAKIM. Proses penyediaan juga dilakukan dalam keadaan bersih dan suci di dapur Fa Kitchen.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Berapa lamakah cookies ini boleh bertahan?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Cookies kami boleh bertahan sehingga 3 hingga 4 bulan jika disimpan di dalam balang kedap udara asal pada suhu bilik. Pastikan penutup ditutup rapat setiap kali selepas makan bagi mengekalkan kesegaran dan kerangupannya.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Bagaimana jika biskut hancur semasa penghantaran?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Kami menggunakan kaedah pembungkusan ekstra selamat (double bubble wrap + kotak tebal keras + pelekat Fragile) secara percuma untuk semua pesanan. Walau bagaimanapun, jika biskut hancur melebihi 40% akibat kecuaian kurier, sila hubungi kami untuk kami hantarkan ganti balang baru!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Berapakah kos penghantaran (postage)?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Postage biasa ialah RM8 untuk Semenanjung dan RM15 untuk Sabah/Sarawak. Tetapi, jika anda memilih <strong>Pakej Kombo (3 Balang)</strong>, anda layak mendapat <strong>FREE Postage</strong> untuk Semenanjung Malaysia! Untuk <strong>Pakej Borong (5 Balang)</strong> pula, FREE Postage diberikan ke seluruh Malaysia!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kaki Laman (Footer) -->
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <a href="#" class="footer-logo">
+                    <div class="logo-container" id="footer-logo-container">
+                        <img src="598883.jpg" id="footer-logo-img" onerror="handleLogoError(this, 'footer-logo-img')" alt="Fa Kitchen Logo" class="footer-logo-img">
+                        <span>Fa Kitchen</span>
+                    </div>
+                </a>
+                <p style="margin-bottom: 20px;">Membawakan anda inovasi cookies premium yang mewah dengan rasa coklat asli. Ketagihan sihat yang sukar dilepaskan!</p>
+                <div style="display: flex; gap: 15px; font-size: 1.5rem;">
+                    <a href="https://www.facebook.com/FaKitchenHomemade" target="_blank" style="color: #fff;"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/fa.crumbs" target="_blank" style="color: #fff;"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@atennnnnnnn7" target="_blank" style="color: #fff;"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="footer-title">Pautan Pantas</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Utama</a></li>
+                    <li><a href="#pricing">Pakej Harga</a></li>
+                    <li><a href="#order">Tempah Sekarang</a></li>
+                    <li><a href="#faq">Soalan Lazim</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="footer-title">Hubungi Kami</h4>
+                <p style="margin-bottom: 10px;"><i class="fa-solid fa-location-dot text-gold"></i> Fa Kitchen, Chemor, Perak, Malaysia.</p>
+                <p style="margin-bottom: 10px;"><i class="fa-solid fa-envelope text-gold"></i> support@fakitchen.com</p>
+                <p><i class="fa-solid fa-phone text-gold"></i> +6016-236 5181</p>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Fa Kitchen Enterprise. Hak Cipta Terpelihara. Dikembangkan khas untuk penukaran jualan maksima.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky Bottom CTA Mobile -->
+    <div class="sticky-cta">
+        <div class="sticky-info">
+            <span class="sticky-title">Pakej Kombo (3 Balang)</span>
+            <span class="sticky-price">RM 45.00 <span style="font-size: 0.75rem; color: var(--text-light); text-decoration: line-through;">RM54.00</span></span>
+        </div>
+        <a href="#order" class="btn-sticky">Beli Sekarang</a>
+    </div>
+
+    <!-- JavaScript Vanilla Logic -->
+    <script>
+        // Logik Pengurusan Ralat Imej (Mencegah Ikon Pecah/Broken Image)
+        function handleLogoError(img, imgId) {
+            // Menggantikan logo dengan representasi SVG premium sekiranya fail tidak ditemui
+            const container = img.parentElement;
+            if (container) {
+                container.innerHTML = `
+                    <div style="width:55px; height:55px; border-radius:50%; background:#4A2c2a; border:2px solid #D4AF37; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 10px rgba(0,0,0,0.1); margin-right: 5px;">
+                        <i class="fa-solid fa-cookie-bite" style="color:#D4AF37; font-size:1.8rem;"></i>
+                    </div>
+                    <span>Fa Kitchen</span>
+                `;
+            }
+        }
+
+        function handleProductError(img) {
+            // Menggantikan poster utama hero dengan kad paparan CSS/SVG interaktif
+            img.outerHTML = `
+                <div class="hero-product-img" style="background: linear-gradient(135deg, #4E312D 0%, #240D0B 100%); border: 4px solid #D4AF37; padding: 40px 20px; text-align: center; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 400px; gap: 20px; border-radius: 20px; box-shadow: 0 20px 40px rgba(74, 44, 42, 0.25); z-index: 2;">
+                    <div style="font-size: 5rem; animation: float 4s ease-in-out infinite; text-shadow: 0 10px 20px rgba(0,0,0,0.5);">🍪</div>
+                    <h3 style="font-family: 'Playfair Display', serif; color: #D4AF37; font-size: 2.2rem; line-height: 1.2;">CRUNCHY BROWNIES</h3>
+                    <p style="font-size: 1.1rem; opacity: 0.9; max-width: 320px; line-height: 1.4; font-style: italic;">"Diet esok, hari ni CRUNCH dulu!"</p>
+                    <div style="display: flex; gap: 10px; margin-top: 10px;">
+                        <span class="badge" style="background: rgba(212, 175, 55, 0.2); color: #D4AF37; border-color: #D4AF37;">Extra Crunchy</span>
+                        <span class="badge" style="background: rgba(212, 175, 55, 0.2); color: #D4AF37; border-color: #D4AF37;">Rich Chocolate</span>
+                    </div>
+                </div>
+            `;
+        }
+
+        function handleSolutionProductError(img) {
+            // Menggantikan imej banner produk kedua dengan visual alternatif kad mini
+            img.outerHTML = `
+                <div class="solution-product-img" style="background: linear-gradient(135deg, #4E312D 0%, #240D0B 100%); border: 3px solid #D4AF37; padding: 25px 15px; text-align: center; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 250px; gap: 15px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.3);">
+                    <div style="font-size: 3rem;">🍪</div>
+                    <h4 style="font-family: 'Playfair Display', serif; color: #D4AF37; font-size: 1.3rem;">BROWNIES COOKIES</h4>
+                    <p style="font-size: 0.9rem; opacity: 0.8; line-height: 1.3;">100% Homemade Recipe</p>
+                </div>
+            `;
+        }
+
+        // Pengurusan Keadaan (State Management)
+        let selectedPackageName = 'Single';
+        let baseProductPrice = 18;
+
+        // Auto-pilih pakej daripada kad harga ke borang
+        function selectPackage(packageName, price) {
+            selectedPackageName = packageName;
+            baseProductPrice = price;
+
+            // Mengemas kini kelas aktif bagi kotak pilihan radio
+            const radioBoxes = document.querySelectorAll('.radio-box');
+            radioBoxes.forEach(box => box.classList.remove('selected'));
+
+            if (packageName === 'Single') {
+                document.getElementById('pkgSingle').checked = true;
+                document.querySelector('[onclick*="Single"]').classList.add('selected');
+            } else if (packageName === 'Kombo') {
+                document.getElementById('pkgKombo').checked = true;
+                document.querySelector('[onclick*="Kombo"]').classList.add('selected');
+            } else if (packageName === 'Borong') {
+                document.getElementById('pkgBorong').checked = true;
+                document.querySelector('[onclick*="Borong"]').classList.add('selected');
+            }
+
+            calculateTotal();
+            
+            // Tatal skrin ke borang tempahan dengan lancar
+            document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Kemas kini pakej dalam borang
+        function updateFormPackage(packageName, price, element) {
+            selectedPackageName = packageName;
+            baseProductPrice = price;
+            
+            const radioBoxes = document.querySelectorAll('.radio-box');
+            radioBoxes.forEach(box => box.classList.remove('selected'));
+            element.classList.add('selected');
+            
+            element.querySelector('input[type="radio"]').checked = true;
+            
+            calculateTotal();
+        }
+
+        // Logik Pengiraan Harga Pantas (Kalkulator Dinamik)
+        function calculateTotal() {
+            const area = document.getElementById('deliveryArea').value;
+            let postage = 0;
+
+            // Penentuan harga pos berdasarkan jenis pakej dan lokasi
+            if (selectedPackageName === 'Single') {
+                postage = (area === 'Semenanjung') ? 8 : 15;
+            } else if (selectedPackageName === 'Kombo') {
+                postage = (area === 'Semenanjung') ? 0 : 15; // Free postage ke Semenanjung
+            } else if (selectedPackageName === 'Borong') {
+                postage = 0; // FREE POSTAGE seluruh Malaysia
+            }
+
+            const total = baseProductPrice + postage;
+
+            // Kemas kini teks ringkasan bil
+            document.getElementById('invoicePackage').innerText = 
+                selectedPackageName === 'Single' ? 'Single Trial (1 Balang)' : 
+                selectedPackageName === 'Kombo' ? 'Pakej Kombo (3 Balang)' : 'Pakej Borong (5 Balang)';
+            
+            document.getElementById('invoiceProductPrice').innerText = `RM ${baseProductPrice.toFixed(2)}`;
+            document.getElementById('invoicePostage').innerText = postage === 0 ? 'PERCUMA' : `RM ${postage.toFixed(2)}`;
+            document.getElementById('invoiceTotal').innerText = `RM ${total.toFixed(2)}`;
+        }
+
+        // Pemuatan Pesanan Terus ke API WhatsApp
+        function submitToWhatsapp(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('fullName').value;
+            const phone = document.getElementById('phone').value;
+            const address = document.getElementById('address').value;
+            const area = document.getElementById('deliveryArea').value;
+            
+            let postage = 0;
+            if (selectedPackageName === 'Single') {
+                postage = (area === 'Semenanjung') ? 8 : 15;
+            } else if (selectedPackageName === 'Kombo') {
+                postage = (area === 'Semenanjung') ? 0 : 15;
+            } else if (selectedPackageName === 'Borong') {
+                postage = 0;
+            }
+            const total = baseProductPrice + postage;
+
+            // Membina Templat Mesej Jualan
+            const message = 
+`Salam Fa Kitchen, saya mahu menempah Brownies Cookies Rangup!
+
+*BUTIRAN PENERIMA:*
+👤 *Nama:* ${name}
+📞 *Telefon:* ${phone}
+📍 *Alamat:* ${address}
+🌐 *Kawasan:* ${area}
+
+*PESANAN SAYA:*
+📦 *Pakej:* ${selectedPackageName === 'Single' ? 'Single Trial (1 Balang)' : selectedPackageName === 'Kombo' ? 'Pakej Kombo (3 Balang)' : 'Pakej Borong (5 Balang)'}
+💵 *Harga Biskut:* RM ${baseProductPrice.toFixed(2)}
+🚚 *Postage:* ${postage === 0 ? 'FREE POSTAGE' : 'RM ' + postage.toFixed(2)}
+💎 *Jumlah Bayaran:* RM ${total.toFixed(2)}
+
+Sila hantarkan maklumat pembayaran bank sekarang. Terima kasih!`;
+
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappNumber = "60162365181"; // Nombor WhatsApp berdasarkan risalah produk
+            
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+            
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // Logik Kaunter Pengiraan Detik (Count Down)
+        function startCountdown() {
+            let totalSeconds = 9918; // Masa bermula: 2 Jam, 45 Minit, 18 Saat
+
+            const timerInterval = setInterval(() => {
+                if (totalSeconds <= 0) {
+                    totalSeconds = 9918; // Ulang semula untuk menetapkan urgensi psikologi
+                }
+
+                totalSeconds--;
+
+                const hours = Math.floor(totalSeconds / 3600);
+                const minutes = Math.floor((totalSeconds % 3600) / 60);
+                const seconds = totalSeconds % 60;
+
+                document.getElementById('hours').innerText = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').innerText = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').innerText = seconds.toString().padStart(2, '0');
+            }, 1000);
+        }
+
+        // Logik Accordion FAQ
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                item.classList.toggle('active');
+                
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+            });
+        });
+
+        // Memulakan aplikasi setelah DOM siap
+        window.onload = function() {
+            calculateTotal();
+            startCountdown();
+        }
+    </script>
+</body>
+</html>
+
+
+
